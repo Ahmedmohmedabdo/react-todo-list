@@ -1,0 +1,57 @@
+/* PAGE BACKGROUND */
+html,
+body {
+  background-color: #0b1f1c !important;
+}
+/* =====PAGE BACKGROUND==== */
+icon-button {
+  transition: all 0.2s !important;
+  -webkit-transition: all 0.2s !important;
+  -moz-transition: all 0.2s !important;
+  -ms-transition: all 0.2s !important;
+  -o-transition: all 0.2s !important;
+}
+.icon-button:hover {
+  
+  box-sizing: 0px 0px 7px #00000099;
+}
+.toDo-active {
+  padding-top: 0px;
+  padding-bottom: 0px;
+  box-sizing: 0px 0px 10px #000000;
+  transition: all 0.1s linear;
+  -webkit-transition: all 0.1s linear;
+  -moz-transition: all 0.1s linear;
+  -ms-transition: all 0.1s linear;
+  -o-transition: all 0.1s linear;
+}
+.toDo-active:hover {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+/* CUSTOM FONTS */
+@font-face {
+  font-family: Alexandria;
+  src: url("/fonts/Alexandria-Regular.ttf");
+  font-weight: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/fonts/Alexandria-Bold.ttf");
+  font-weight: bold;
+  font-display: swap;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/fonts/Alexandria-Black.ttf");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/fonts/Alexandria-Light.ttf");
+  font-weight: 200;
+  font-display: swap;
+}
+/* =====CUSTOM FONTS==== */
