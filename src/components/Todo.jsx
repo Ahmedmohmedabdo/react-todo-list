@@ -5,12 +5,11 @@ import DeleteOutlineOutlined from "@mui/icons-material/DeleteOutlineOutlined";
 import ModeEditOutlineOutlinedIcon from "@mui/icons-material/ModeEditOutlineOutlined";
 import { useContext } from "react";
 import { ToDoContext } from "../context/TodoContext";
-import {TaostContext} from "../context/ToastContext"
-
+import { useToast } from "../context/ToastContext";
 
 function Todo({ todo, showDelete, showUpdete }) {
   const { todos, setTodos } = useContext(ToDoContext);
-  const {showHideToast} = useContext(TaostContext)
+  const { showHideToast } = useToast();
 
   function heandelUpdateClick() {
     showUpdete(todo);
@@ -26,7 +25,7 @@ function Todo({ todo, showDelete, showUpdete }) {
     });
     setTodos(UptatedTodos);
     localStorage.setItem("todos", JSON.stringify(UptatedTodos));
-    showHideToast("تم التعديل بنجاح " )
+    showHideToast("تم التعديل بنجاح ");
   }
   //End Check Todo
 

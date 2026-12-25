@@ -4,8 +4,7 @@ import { ToDoContext } from "./context/TodoContext";
 import { v4 as uuidv4 } from "uuid";
 import { useState } from "react";
 import { createTheme, ThemeProvider } from "@mui/material";
-import MySnackBar from "./components/MySnackBar";
-import { TaostContext } from "./context/ToastContext";
+import { ToastProvider } from "./context/ToastContext";
 const theme = createTheme({
   typography: {
     fontFamily: ["Alexandria"],
@@ -39,18 +38,10 @@ const initialTodos = [
 
 function App() {
   const [todos, setTodos] = useState(initialTodos);
-  const [open, setOpen] = useState(false);
-  const [massage, setMassage] = useState("");
-  function showHideToast(massagePrameter) {
-    setOpen(true);
-    setMassage(massagePrameter);
-    setTimeout(() => {
-      setOpen(false);
-    }, 3000);
-  }
+
   return (
     <ThemeProvider theme={theme}>
-      <TaostContext.Provider value={{ showHideToast }}>
+      <ToastProvider>
         <div
           style={{
             display: "flex",
@@ -60,12 +51,11 @@ function App() {
             direction: "rtl",
           }}
         >
-          <MySnackBar open={open} massage={massage} />
           <ToDoContext.Provider value={{ todos, setTodos }}>
             <ToDoLIst />
           </ToDoContext.Provider>
         </div>
-      </TaostContext.Provider>
+      </ToastProvider>
     </ThemeProvider>
   );
 }

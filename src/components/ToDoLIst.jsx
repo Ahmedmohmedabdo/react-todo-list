@@ -21,11 +21,13 @@ import DialogActions from "@mui/material/DialogActions";
 import DialogContent from "@mui/material/DialogContent";
 import DialogContentText from "@mui/material/DialogContentText";
 import DialogTitle from "@mui/material/DialogTitle";
-import { TaostContext } from "../context/ToastContext";
+import {useToast } from "../context/ToastContext";
 
 function ToDoLIst() {
   const { todos, setTodos } = useContext(ToDoContext);
-  const { showHideToast } = useContext(TaostContext);
+
+  const { showHideToast } = useToast();
+
   const [inputvalue, setInputvalue] = useState("");
   const [filterTodo, setFilterTodo] = useState("All");
   const [showDeleteAlert, setShowDeleteAlert] = useState(false);
@@ -293,7 +295,7 @@ function ToDoLIst() {
             >
               <Button
                 onClick={heandelAddClick}
-                disabled={inputvalue.length <= 3}
+                disabled={inputvalue.length < 3}
                 sx={{
                   width: "100%",
                   height: "100%",
