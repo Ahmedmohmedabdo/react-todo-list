@@ -21,20 +21,7 @@ const theme = createTheme({
   },
 });
 
-const initialTodos = [
-  {
-    id: uuidv4(),
-    titel: "المهمه الاولى",
-    descripton: " التفاصيل الخاصه بالمهمه الاولى ",
-    isActive: false,
-  },
-  {
-    id: uuidv4(),
-    titel: "المهمه  الثانيه",
-    descripton: " التفاصيل الخاصه بالمهمه الثانيه ",
-    isActive: false,
-  },
-];
+const initialTodos = [];
 
 function App() {
   const [todos, setTodos] = useState(initialTodos);
