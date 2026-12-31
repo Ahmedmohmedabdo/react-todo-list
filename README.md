@@ -1,5 +1,4 @@
-Live Demo react-todo-list-tawny-ten.vercel.app
-
+Live Demo [react-todo-list-tawny-ten.vercel.app]
 # ToDo List Project
 
 A simple task management application built with React and Material UI.
