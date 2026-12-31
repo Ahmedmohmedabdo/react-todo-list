@@ -63,11 +63,11 @@ function ToDoLIst() {
 
   // get Todo data from localStorage
   useEffect(() => {
-    let storageTodos = JSON.parse(localStorage.getItem("todos"));
+    const storageTodos = JSON.parse(localStorage.getItem("todos"));
     if (storageTodos) {
       setTodos(storageTodos);
     }
-  }, []);
+  }, [setTodos]);
   // event heandelr Add Todo
   function heandelAddClick() {
     const newTodo = {
@@ -295,7 +295,7 @@ function ToDoLIst() {
             >
               <Button
                 onClick={heandelAddClick}
-                disabled={inputvalue.length < 3}
+                disabled={inputvalue.trim().length < 3}
                 sx={{
                   width: "100%",
                   height: "100%",

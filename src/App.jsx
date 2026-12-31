@@ -1,7 +1,6 @@
 import ToDoLIst from "./components/ToDoLIst";
 import "./App.css";
 import { ToDoContext } from "./context/TodoContext";
-import { v4 as uuidv4 } from "uuid";
 import { useState } from "react";
 import { createTheme, ThemeProvider } from "@mui/material";
 import { ToastProvider } from "./context/ToastContext";

@@ -11,7 +11,8 @@ function Todo({ todo, showDelete, showUpdete }) {
   const { todos, setTodos } = useContext(ToDoContext);
   const { showHideToast } = useToast();
 
-  function heandelUpdateClick() {
+  function heandelUpdateClick(e) {
+    e.currentTarget.blur();
     showUpdete(todo);
   }
 

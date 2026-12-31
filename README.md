@@ -1,16 +1,102 @@
-# React + Vite
+# ToDo List Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple task management application built with React and Material UI.
 
-Currently, two official plugins are available:
+I built this project to practice React, manage state using Context API, and work with Local Storage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add new tasks.
+- Edit task titles and descriptions.
+- Delete tasks with a confirmation dialog.
+- Mark tasks as completed or uncompleted.
+- Filter tasks by status.
+- Save tasks in Local Storage.
+- Display notifications using Snackbar.
+- Arabic interface with RTL support.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Material UI (MUI)
+- Vite
+- React Context API
+- Local Storage
+- UUID
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+    public/
+    ├── fonts/
+    ├── favicon.svg
+    └── icons.svg
+
+    src/
+    ├── assets/
+    ├── components/
+    │   ├── MySnackBar.jsx
+    │   ├── Todo.jsx
+    │   └── ToDoLIst.jsx
+    ├── context/
+    │   ├── ToastContext.jsx
+    │   └── TodoContext.js
+    ├── App.jsx
+    ├── App.css
+    ├── index.css
+    └── main.jsx
+
+## Getting Started
+
+### 1. Clone the repository
+
+    git clone YOUR_REPOSITORY_URL
+
+### 2. Open the project folder
+
+    cd "ToDo List Project"
+
+### 3. Install dependencies
+
+    npm install
+
+### 4. Run the project
+
+    npm run dev
+
+Open the local URL shown in the terminal.
+
+## Available Scripts
+
+- `npm run dev` - Start the development server.
+- `npm run build` - Build the project for production.
+- `npm run preview` - Preview the production build.
+- `npm run lint` - Check the code for linting errors.
+
+## State Management
+
+The project uses React Context API to share data between components.
+
+- TodoContext: Manages tasks and their state.
+- ToastContext: Manages notifications.
+
+## Local Storage
+
+Tasks are saved in the browser's Local Storage, so they remain available after refreshing the page.
+
+## Future Improvements
+
+- Add task priorities.
+- Add due dates.
+- Add a search feature.
+- Add light and dark mode switching.
+
+## Author
+
+Ahmed Mohmed
+
+## License
+
+No license has been specified for this project.
